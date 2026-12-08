@@ -1,144 +1,87 @@
 # MathShortcuts
-MathShortcuts is a program that uses AutoHotkey v2.0 that lets you turn regular keyboard-symbols into math-symbols (e.g., ^2 into ², etc.) to efficiently do math on softwares that don't support fancy math equations.
 
-In the current version, there are 28 available shortcuts including:
-1. +- into ±
-2. *x into ×
-3. *d into ⋅
-4. :- into ÷
-5. -> into →
-6. <- into ←
-7. sqrt into √
-8. cbrt into ∛
-9. deg into °
-10. ang into ∠
-11. delta into Δ
-12. pi into π
-13. theta into θ
-14. alpha into α
-15. epsilon into ∈
-16. sigma into Σ
-17. mu into μ
-18. real into ℝ
-19. integer into ℤ
-20. rational into ℚ
-21. infinity into ∞
-22. != into ≠
-23. ~= into ≅
-24. approx into ≈
-25. <= into ≤
-26. >= into ≥
-27. perpendicular  into ⊥
-28. parallel into ∥
+**MathShortcuts** is a program that uses **AutoHotkey v2.0** that lets you turn regular keyboard-symbols into math-symbols (e.g., `^2` into `²`, etc.) to efficiently do math on softwares that don't support fancy math equations.
+
+---
+
+## Available Shortcuts
+
+In the current version, there are **28 available shortcuts** including:
+
+| # | Shortcut | Symbol | # | Shortcut | Symbol |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | `+-` | `±` | 15 | `epsilon` | `∈` |
+| 2 | `*x` | `×` | 16 | `sigma` | `Σ` |
+| 3 | `*d` | `⋅` | 17 | `mu` | `μ` |
+| 4 | `:-` | `÷` | 18 | `real` | `ℝ` |
+| 5 | `->` | `→` | 19 | `integer` | `ℤ` |
+| 6 | `<-` | `←` | 20 | `rational` | `ℚ` |
+| 7 | `sqrt` | `√` | 21 | `infinity` | `∞` |
+| 8 | `cbrt` | `∛` | 22 | `!=` | `≠` |
+| 9 | `deg` | `°` | 23 | `~=` | `≅` |
+| 10 | `ang` | `∠` | 24 | `approx` | `≈` |
+| 11 | `delta` | `Δ` | 25 | `<=` | `≤` |
+| 12 | `pi` | `π` | 26 | `>=` | `≥` |
+| 13 | `theta` | `θ` | 27 | `perpendicular` | `⊥` |
+| 14 | `alpha` | `α` | 28 | `parallel` | `∥` |
+
+---
+
+## Other Features
 
 There are also several other seperate features, including:
-1. Superscript and subscript shortcuts
-   E.g., ^123 into ¹²³ instantly, without needing to write ^1, ^2, and ^3 seperately. This also includes an auto-cancel feature when pressing user presses backspace.
-   Since unicode has a limited amount of subscripts and superscripts, a feature has been implemented to automatically turn a characters that doesn't have a superscript/subscript version into its original character when user attempts to make a superscript/subscript of it.
 
-  Superscripts and subscripts that are available include:
-   a. Superscripts
-      1. 0 into ⁰
-      2. 1 into ¹
-      3. 2 into ²
-      4. 3 into ³
-      5. 4 into ⁴
-      6. 5 into ⁵
-      7. 6 into ⁶
-      8. 7 into ⁷
-      9. 8 into ⁸
-      10. 9 into ⁹
-      11. a into ᵃ
-      12. b into ᵇ
-      13. c into ᶜ
-      14. d into ᵈ
-      15. e into ᵉ
-      16. f into ᶠ
-      17. g into ᵍ
-      18. h into ʰ
-      19. i into ⁱ
-      20. j into ʲ
-      21. k into ᵏ
-      22. l into ˡ
-      23. m into ᵐ
-      24. n into ⁿ
-      25. o into ᵒ
-      26. p into ᵖ
-      27. q into 𐞥
-      28. r into ʳ
-      29. s into ˢ
-      30. t into ᵗ
-      31. u into ᵘ
-      32. v into ᵛ
-      33. w into ʷ
-      34. x into ˣ
-      35. y into ʸ
-      36. z into ᶻ
-      37. A into ᴬ
-      38. B into ᴮ
-      39. C into ꟲ
-      40. D into ᴰ
-      41. E into ᴱ
-      42. F into ꟳ
-      43. G into ᴳ
-      44. H into ᴴ
-      45. I into ᴵ
-      46. J into ᴶ
-      47. K into ᴷ
-      48. L into ᴸ
-      49. M into ᴹ
-      50. N into ᴺ
-      51. O into ᴼ
-      52. P into ᴾ
-      53. Q into ꟴ
-      54. R into ᴿ
-      55. T into ᵀ
-      56. U into ᵁ
-      57. V into ⱽ
-      58. W into ᵂ
-      59. X into ᵡ
-      60. Y into 𐞲
-      61. Z into ᙆ
-      62. + into ⁺
-      63. - into ⁻
-      64. = into ⁼
-      65. ( into ⁽
-      66. ) into ⁾
-      67. / into ᐟ
+### 1. Superscript and subscript shortcuts
+E.g., `^123` into `¹²³` instantly, without needing to write `^1`, `^2`, and `^3` seperately. This also includes an **auto-cancel feature** when pressing user presses `backspace`.
 
-   b. Subscripts
-      1. 0 into ₀
-      2. 1 into ₁
-      3. 2 into ₂
-      4. 3 into ₃
-      5. 4 into ₄
-      6. 5 into ₅
-      7. 6 into ₆
-      8. 7 into ₇
-      9. 8 into ₈
-      10. 9 into ₉
-      11. a into ₐ
-      12. e into ₑ
-      13. h into ₕ
-      14. i into ᵢ
-      15. j into ⱼ
-      16. k into ₖ
-      17. l into ₗ
-      18. m into ₘ
-      19. n into ₙ
-      20. o into ₒ
-      21. p into ₚ
-      22. r into ᵣ
-      23. s into ₛ
-      24. t into ₜ
-      25. u into ᵤ
-      26. v into ᵥ
-      27. x into ₓ
-      28. + into ₊
-      29. - into ₋
-      30. = into ₌
-      31. ( into ₍
-      32. ) into ₎
+> **Note:** Since unicode has a limited amount of subscripts and superscripts, a feature has been implemented to automatically turn a characters that doesn't have a superscript/subscript version into its original character when user attempts to make a superscript/subscript of it.
 
-2. Quick hotkey suspension
-   Basically, this allows turning MathShortcuts on/off easily using the shortcut ` + Esc so that typos don't occur. (e.g., multiple accidentally typed as μltiple)
+Superscripts and subscripts that are available include:
+
+<details>
+<summary><b>a. Superscripts (67 available)</b></summary>
+<br>
+
+| # | Input | Output | # | Input | Output | # | Input | Output | # | Input | Output |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | `0` | `⁰` | 18 | `h` | `ʰ` | 35 | `y` | `ʸ` | 52 | `P` | `ᴾ` |
+| 2 | `1` | `¹` | 19 | `i` | `ⁱ` | 36 | `z` | `ᶻ` | 53 | `Q` | `ꟴ` |
+| 3 | `2` | `²` | 20 | `j` | `ʲ` | 37 | `A` | `ᴬ` | 54 | `R` | `ᴿ` |
+| 4 | `3` | `³` | 21 | `k` | `ᵏ` | 38 | `B` | `ᴮ` | 55 | `T` | `ᵀ` |
+| 5 | `4` | `⁴` | 22 | `l` | `ˡ` | 39 | `C` | `ꟲ` | 56 | `U` | `ᵁ` |
+| 6 | `5` | `⁵` | 23 | `m` | `ᵐ` | 40 | `D` | `ᴰ` | 57 | `V` | `ⱽ` |
+| 7 | `6` | `⁶` | 24 | `n` | `ⁿ` | 41 | `E` | `ᴱ` | 58 | `W` | `ᵂ` |
+| 8 | `7` | `⁷` | 25 | `o` | `ᵒ` | 42 | `F` | `ꟳ` | 59 | `X` | `ᵡ` |
+| 9 | `8` | `⁸` | 26 | `p` | `ᵖ` | 43 | `G` | `ᴳ` | 60 | `Y` | `𐞲` |
+| 10 | `9` | `⁹` | 27 | `q` | `𐞥` | 44 | `H` | `ᴴ` | 61 | `Z` | `ᙆ` |
+| 11 | `a` | `ᵃ` | 28 | `r` | `ʳ` | 45 | `I` | `ᴵ` | 62 | `+` | `⁺` |
+| 12 | `b` | `ᵇ` | 29 | `s` | `ˢ` | 46 | `J` | `ᴶ` | 63 | `-` | `⁻` |
+| 13 | `c` | `ᶜ` | 30 | `t` | `ᵗ` | 47 | `K` | `ᴷ` | 64 | `=` | `⁼` |
+| 14 | `d` | `ᵈ` | 31 | `u` | `ᵘ` | 48 | `L` | `ᴸ` | 65 | `(` | `⁽` |
+| 15 | `e` | `ᵉ` | 32 | `v` | `ᵛ` | 49 | `M` | `ᴹ` | 66 | `)` | `⁾` |
+| 16 | `f` | `ᶠ` | 33 | `w` | `ʷ` | 50 | `N` | `ᴺ` | 67 | `/` | `ᐟ` |
+| 17 | `g` | `ᵍ` | 34 | `x` | `ˣ` | 51 | `O` | `ᴼ` | | | |
+
+</details>
+
+<details>
+<summary><b>b. Subscripts (32 available)</b></summary>
+<br>
+
+| # | Input | Output | # | Input | Output | # | Input | Output | # | Input | Output |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 1 | `0` | `₀` | 9 | `8` | `₈` | 17 | `l` | `ₗ` | 25 | `u` | `ᵤ` |
+| 2 | `1` | `₁` | 10 | `9` | `₉` | 18 | `m` | `ₘ` | 26 | `v` | `ᵥ` |
+| 3 | `2` | `₂` | 11 | `a` | `ₐ` | 19 | `n` | `ₙ` | 27 | `x` | `ₓ` |
+| 4 | `3` | `₃` | 12 | `e` | `ₑ` | 20 | `o` | `ₒ` | 28 | `+` | `₊` |
+| 5 | `4` | `₄` | 13 | `h` | `ₕ` | 21 | `p` | `ₚ` | 29 | `-` | `₋` |
+| 6 | `5` | `₅` | 14 | `i` | `ᵢ` | 22 | `r` | `ᵣ` | 30 | `=` | `₌` |
+| 7 | `6` | `₆` | 15 | `j` | `ⱼ` | 23 | `s` | `ₛ` | 31 | `(` | `₍` |
+| 8 | `7` | `₇` | 16 | `k` | `ₖ` | 24 | `t` | `ₜ` | 32 | `)` | `₎` |
+
+</details>
+
+---
+
+### 2. Quick hotkey suspension
+Basically, this allows turning MathShortcuts on/off easily using the shortcut `` ` + Esc `` so that typos don't occur. (e.g., `multiple` accidentally typed as `μltiple`)
